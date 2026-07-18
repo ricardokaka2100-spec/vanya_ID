@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+<meta name="theme-color" content="#1a0a14" />
+<title>Vanya Imut Kece Abiez ✦ Bio Link</title>
+
+<!-- Tailwind CSS via CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Font Awesome via CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'pastel-pink': '#FFC0CB',
+          'hot-pink': '#FF69B4',
+          'deep-pink': '#FF1493',
+          'soft-pink': '#FFB6C1',
+          'bg-dark': '#1a0a14',
+          'bg-darker': '#120509',
+        },
+        fontFamily: {
+          display: ['Fredoka', 'sans-serif'],
+          body: ['Space Grotesk', 'sans-serif'],
+          cute: ['Quicksand', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  * { -webkit-tap-highlight-color: transparent; }
+  html, body { overflow-x: hidden; scroll-behavior: smooth; }
+  body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: #1a0a14;
+    color: #fff;
+    min-height: 100vh;
+    /* Background dengan pola cute kitty */
+    background-image:
+      radial-gradient(at 20% 10%, rgba(255, 105, 180, 0.25) 0px, transparent 50%),
+      radial-gradient(at 80% 0%, rgba(255, 20, 147, 0.2) 0px, transparent 50%),
+      radial-gradient(at 0% 80%, rgba(255, 192, 203, 0.15) 0px, transparent 50%),
+      radial-gradient(at 80% 90%, rgba(255, 105, 180, 0.2) 0px, transparent 50%),
+      url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23FF69B4' fill-opacity='0.08'%3E%3Cpath d='M30 30c0-5.5-4.5-10-10-10s-10 4.5-10 10 4.5 10 10 10 10-4.5 10-10zm20 0c0-5.5-4.5-10-10-10s-10 4.5-10 10 4.5 10 10 10 10-4.5 10-10z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  .blob {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.5;
+    z-index: 0;
+    pointer-events: none;
+    animation: floatBlob 15s ease-in-out infinite;
+  }
+  .blob-1 { width: 300px; height: 300px; background: #FF69B4; top: -100px; left: -100px; }
+  .blob-2 { width: 250px; height: 250px; background: #FF1493; bottom: 10%; right: -80px; animation-delay: -5s; }
+  .blob-3 { width: 200px; height: 200px; background: #FFC0CB; top: 50%; left: 50%; animation-delay: -10s; }
+
+  @keyframes floatBlob {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    33% { transform: translate(30px, -30px) scale(1.1); }
+    66% { transform: translate(-20px, 20px) scale(0.95); }
+  }
+
+  @keyframes pulse-ring {
+    0% { transform: scale(0.95); opacity: 0.7; }
+    50% { transform: scale(1.05); opacity: 0.3; }
+    100% { transform: scale(0.95); opacity: 0.7; }
+  }
+  .pulse-ring { animation: pulse-ring 2.5s ease-in-out infinite; }
+
+  @keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+  .shimmer-border {
+    background: linear-gradient(90deg, #FF69B4, #FFC0CB, #FF1493, #FF69B4);
+    background-size: 200% 100%;
+    animation: shimmer 3s linear infinite;
+  }
+
+  @keyframes float-heart {
+    0% { transform: translateY(0) scale(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-100px) scale(1.5) rotate(360deg); opacity: 0; }
+  }
+  .touch-heart {
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    animation: float-heart 1.5s ease-out forwards;
+  }
+
+  .floating-heart {
+    position: absolute;
+    animation: float-heart 3s ease-out infinite;
+    pointer-events: none;
+  }
+
+  .card-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .card-hover:active { transform: scale(0.97); }
+  @media (hover: hover) {
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px -10px rgba(255, 105, 180, 0.4);
+    }
+  }
+
+  .link-btn {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+  .link-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.5s ease, height 0.5s ease;
+  }
+  .link-btn:active::before { width: 400px; height: 400px; }
+  .link-btn:active { transform: scale(0.96); }
+
+  .gradient-text {
+    background: linear-gradient(135deg, #FFC0CB 0%, #FF69B4 50%, #FF1493 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glass {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 192, 203, 0.2);
+  }
+  .glass-dark {
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 105, 180, 0.15);
+  }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #120509; }
+  ::-webkit-scrollbar-thumb { background: #FF69B4; border-radius: 10px; }
+
+  .gallery-img {
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+  .gallery-img:active { transform: scale(0.95); }
+  @media (hover: hover) {
+    .gallery-img:hover {
+      transform: translateY(-5px) scale(1.02);
+      box-shadow: 0 15px 35px rgba(255, 105, 180, 0.5);
+    }
+  }
+
+  .info-card {
+    background: linear-gradient(135deg, rgba(255,182,193,0.15) 0%, rgba(255,105,180,0.1) 100%);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 182, 193, 0.3);
+  }
+
+  /* LIGHTBOX STYLES */
+  .lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    z-index: 10000;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  .lightbox.active {
+    display: flex;
+    opacity: 1;
+  }
+  .lightbox img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+  }
+  .lightbox-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 105, 180, 0.3);
+    border: none;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    transition: all 0.3s ease;
+    z-index: 10001;
+  }
+  .lightbox-nav:hover {
+    background: rgba(255, 105, 180, 0.6);
+    transform: translateY(-50%) scale(1.1);
+  }
+  .lightbox-prev { left: 20px; }
+  .lightbox-next { right: 20px; }
+  .lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(255, 105, 180, 0.3);
+    border: none;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 24px;
+    transition: all 0.3s ease;
+    z-index: 10001;
+  }
+  .lightbox-close:hover {
+    background: rgba(255, 105, 180, 0.6);
+    transform: rotate(90deg);
+  }
+  .lightbox-counter {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255, 105, 180, 0.5);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  
+  .lightbox-content {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  @media (max-width: 640px) {
+    .lightbox-nav {
+      width: 40px;
+      height: 40px;
+      font-size: 16px;
+    }
+    .lightbox-prev { left: 10px; }
+    .lightbox-next { right: 10px; }
+    .lightbox-close {
+      width: 40px;
+      height: 40px;
+      font-size: 20px;
+    }
+  }
+</style>
+</head>
+
+<body class="relative min-h-screen">
+
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+<div class="blob blob-3"></div>
+
+<main class="relative z-10 max-w-md mx-auto px-5 py-8 sm:py-12 md:max-w-2xl lg:max-w-4xl">
+
+  <!-- PROFILE SECTION -->
+  <section class="text-center mb-8">
+    <div class="relative inline-block mb-5">
+      <div class="absolute inset-0 rounded-full bg-hot-pink/40 pulse-ring"></div>
+      <div class="relative w-32 h-32 sm:w-40 sm:h-40 rounded-full p-1 shimmer-border">
+        <img
+          src="pp.png"
+          alt="Vanya Profile"
+          class="w-full h-full rounded-full object-cover border-4 border-bg-dark"
+          loading="lazy"
+        />
+      </div>
+      <span class="absolute bottom-2 right-2 w-6 h-6 bg-green-400 rounded-full border-4 border-bg-dark shadow-lg"></span>
+    </div>
+
+    <h1 class="font-display text-4xl sm:text-5xl font-bold gradient-text mb-2">
+      Vanya Imut Kece Abiez ✦
+    </h1>
+    <p class="font-display text-soft-pink/90 text-base sm:text-lg mb-3">
+      @pannelz_ · girlie 
+    </p>
+    <p class="text-white/70 text-sm sm:text-base max-w-sm mx-auto leading-relaxed">
+      soft spoken · introvert · suka juju my boypren 💕<br />
+      currently halu & reading novels ✦
+    </p>
+
+    <div class="flex flex-wrap justify-center gap-2 mt-5">
+      <span class="glass px-3 py-1.5 rounded-full text-xs font-medium text-pastel-pink flex items-center gap-1.5">
+        <i class="fa-solid fa-heart text-hot-pink"></i> Introvert
+      </span>
+      <span class="glass px-3 py-1.5 rounded-full text-xs font-medium text-pastel-pink flex items-center gap-1.5">
+        <i class="fa-solid fa-book text-hot-pink"></i> Novel Lover
+      </span>
+      <span class="glass px-3 py-1.5 rounded-full text-xs font-medium text-pastel-pink flex items-center gap-1.5">
+        <i class="fa-solid fa-music text-hot-pink"></i> Music Addict
+      </span>
+    </div>
+  </section>
+
+  <!-- GALERI FOTO - SECTION 1: ROBLOX (4 FOTO) -->
+  <section class="mb-6">
+    <div class="glass-dark rounded-3xl p-5 sm:p-6 card-hover">
+      <div class="flex items-center gap-2 mb-5">
+        <i class="fa-solid fa-gamepad text-2xl text-hot-pink"></i>
+        <span class="text-sm font-bold text-hot-pink uppercase tracking-wider">Galeri Roblox</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- FOTO ROBLOX 1 -->
+        <div class="relative group">
+          <div class="rounded-2xl overflow-hidden border-2 border-hot-pink/30 gallery-img" onclick="openLightbox(0, 'roblox')">
+            <img
+              src="rblx1.png"
+              alt="Roblox Foto 1"
+              class="w-full h-64 sm:h-56 object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div class="absolute bottom-3 left-3 right-3 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <p class="text-sm font-semibold"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FOTO ROBLOX 2 -->
+        <div class="relative group">
+          <div class="rounded-2xl overflow-hidden border-2 border-hot-pink/30 gallery-img" onclick="openLightbox(1, 'roblox')">
+            <img
+              src="rblx2.png"
+              alt="Roblox Foto 2"
+              class="w-full h-64 sm:h-56 object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div class="absolute bottom-3 left-3 right-3 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <p class="text-sm font-semibold"> </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FOTO ROBLOX 3 -->
+        <div class="relative group">
+          <div class="rounded-2xl overflow-hidden border-2 border-hot-pink/30 gallery-img" onclick="openLightbox(2, 'roblox')">
+            <img
+              src="rblx3.png"
+              alt="Roblox Foto 3"
+              class="w-full h-64 sm:h-56 object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div class="absolute bottom-3 left-3 right-3 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <p class="text-sm font-semibold"> </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FOTO ROBLOX 4 -->
+        <div class="relative group">
+          <div class="rounded-2xl overflow-hidden border-2 border-hot-pink/30 gallery-img" onclick="openLightbox(3, 'roblox')">
+            <img
+              src="pp.png"
+              alt="Roblox Foto 4"
+              class="w-full h-64 sm:h-56 object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div class="absolute bottom-3 left-3 right-3 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <p class="text-sm font-semibold">Adventure Time ✨</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERI FOTO - SECTION 2: KUCING (1 FOTO) -->
+  <section class="mb-6">
+    <div class="glass-dark rounded-3xl p-5 sm:p-6 card-hover">
+      <div class="flex items-center gap-2 mb-5">
+        <i class="fa-solid fa-cat text-2xl text-hot-pink"></i>
+        <span class="text-sm font-bold text-hot-pink uppercase tracking-wider">Kucing Kesayangan (1 Foto)</span>
+      </div>
+
+      <div class="grid grid-cols-1 gap-4">
+        <div class="relative group max-w-md mx-auto">
+          <div class="rounded-2xl overflow-hidden border-2 border-hot-pink/30 gallery-img" onclick="openLightbox(0, 'kucing')">
+            <img
+              src="cat.png"
+              alt="Kucing Lucu"
+              class="w-full h-72 sm:h-96 object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <div class="absolute bottom-3 left-3 right-3 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <p class="text-sm font-semibold">My Cat</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERI FOTO - SECTION 3: RANDOM (5 FOTO) -->
+  <section class="mb-6">
+    <div class="glass-dark rounded-3xl p-5 sm:p-6 card-hover">
+      <div class="flex items-center gap-2 mb-5">
+        <i class="fa-solid fa-images text-2xl text-hot-pink"></i>
+        <span class="text-sm font-bold text-hot-pink uppercase tracking-wider">Random Pictures (5 Foto)</span>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+        <!-- FOTO RANDOM 1 -->
+        <div class="relative group">
+          <div class="rounded-xl overflow-hidden border-2 border-hot-pink/30 gallery-img" onclick="openLightbox(0, 'random')">
+            <img
+              src="p1.png"
+              alt="Random 1"
+              class="w-full h-40 sm:h-48 object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+          </div>
+        </div>
+
+        <!-- FOTO RANDOM 2 -->
+        <div class="relative group">
+          <div class="rounded-xl overflow-hidden border-2 border-hot-pink/30 gallery-img" onclick="openLightbox(1, 'random')">
+            <img
+              src="p7.png"
+              alt="Random 2"
+              class="w-full h-40 sm:h-48 object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+          </div>
+        </div>
+
+        <!-- FOTO RANDOM 3 -->
+        <div class="relative group">
+          <div class="rounded-xl overflow-hidden border-2 border-hot-pink/30 gallery-img" onclick="openLightbox(2, 'random')">
+            <img
+              src="p3.png"
+              alt="Random 3"
+              class="w-full h-40 sm:h-48 object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+          </div>
+        </div>
+
+        <!-- FOTO RANDOM 4 -->
+        <div class="relative group">
+          <div class="rounded-xl overflow-hidden border-2 border-hot-pink/30 gallery-img" onclick="openLightbox(3, 'random')">
+            <img
+              src="p4.png"
+              alt="Random 4"
+              class="w-full h-40 sm:h-48 object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+          </div>
+        </div>
+
+        <!-- FOTO RANDOM 5 -->
+        <div class="relative group">
+          <div class="rounded-xl overflow-hidden border-2 border-hot-pink/30 gallery-img" onclick="openLightbox(4, 'random')">
+            <img
+              src="pp.png"
+              alt="Random 5"
+              class="w-full h-40 sm:h-48 object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TENTANG VANYA SECTION -->
+  <section class="mb-6">
+    <div class="glass-dark rounded-3xl p-5 sm:p-6 card-hover">
+      <div class="flex items-center gap-2 mb-5">
+        <i class="fa-solid fa-user text-2xl text-hot-pink"></i>
+        <span class="text-sm font-bold text-hot-pink uppercase tracking-wider">Tentang Vanya</span>
+      </div>
+
+      <div class="space-y-3 text-sm text-white/80 leading-relaxed">
+        <p class="info-card rounded-xl p-4">
+          <span class="text-hot-pink font-semibold">Halo saya Vannz,</span> biasa di panggil nengok di kasih dimsum lov yu bng, ini adalah sosok vannz imut kece abiez yg suka juju my boypren, dan orang paling soft spoken.
+        </p>
+        
+        <p class="info-card rounded-xl p-4">
+          Ada 1 keunikan yg ada di diri vannz yg imut ini, keunikannya adalah <span class="text-hot-pink font-semibold">gk punya keunikan</span>.
+        </p>
+
+        <p class="info-card rounded-xl p-4">
+          Vannz ini salah satu orang yg introvert, klo yu yu pada ketemu gua, <span class="text-hot-pink font-bold">UDAH GUA KACAGIN LU ANJ</span>.
+        </p>
+
+        <p class="info-card rounded-xl p-4">
+          Dan vannz ini <span class="text-hot-pink font-semibold">suks cuking</span>, vannz udah punya pendamping hidupnya, dia adalah <span class="text-soft-pink font-bold">Ameng</span>, cuking tersayang vannz dan pendamping hidup vannz imut. Ameng sekarang punya anak yg imut kiyut kayak babu nya.
+        </p>
+
+        <p class="text-xs text-white/60 italic mt-4">
+          Udah sekian salam dari vannz imut kiyut kece abiez 💕
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFO CARDS GRID -->
+  <section class="mb-6">
+    <div class="grid grid-cols-2 gap-3">
+      <div class="glass rounded-2xl p-4 card-hover">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center mb-2">
+          <i class="fa-solid fa-palette text-white text-lg"></i>
+        </div>
+        <p class="text-xs text-white/60 mb-1">Warna Favorit</p>
+        <p class="font-semibold text-white text-sm">Always Biru 💙</p>
+      </div>
+
+      <div class="glass rounded-2xl p-4 card-hover">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-orange-400 to-red-500 flex items-center justify-center mb-2">
+          <i class="fa-solid fa-utensils text-white text-lg"></i>
+        </div>
+        <p class="text-xs text-white/60 mb-1">Makanan Favorit</p>
+        <p class="font-semibold text-white text-sm">Dimsum, Mie </p>
+      </div>
+
+      <div class="glass rounded-2xl p-4 card-hover">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-600 to-amber-800 flex items-center justify-center mb-2">
+          <i class="fa-solid fa-mug-hot text-white text-lg"></i>
+        </div>
+        <p class="text-xs text-white/60 mb-1">Minuman Favorit</p>
+        <p class="font-semibold text-white text-sm">Coklat, Air Putih </p>
+      </div>
+
+      <div class="glass rounded-2xl p-4 card-hover">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-pink-400 to-rose-500 flex items-center justify-center mb-2">
+          <i class="fa-solid fa-cat text-white text-lg"></i>
+        </div>
+        <p class="text-xs text-white/60 mb-1">Hewan Favorit</p>
+        <p class="font-semibold text-white text-sm">Kuceng Lucu </p>
+      </div>
+
+      <div class="glass rounded-2xl p-4 card-hover col-span-2">
+        <div class="flex items-center gap-2 mb-2">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-purple-400 to-pink-500 flex items-center justify-center">
+            <i class="fa-solid fa-heart text-white text-lg"></i>
+          </div>
+          <p class="text-xs text-white/60">Hobi</p>
+        </div>
+        <p class="font-semibold text-white text-sm">Baca Novel, Mendengarkan Musik, Halu 📚🎧</p>
+      </div>
+
+      <div class="glass rounded-2xl p-4 card-hover">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-yellow-400 to-amber-500 flex items-center justify-center mb-2">
+          <i class="fa-solid fa-star text-white text-lg"></i>
+        </div>
+        <p class="text-xs text-white/60 mb-1">Cita-cita</p>
+        <p class="font-semibold text-white text-sm">Jadi Anak Orkay 💰</p>
+      </div>
+
+      <div class="glass rounded-2xl p-4 card-hover">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-green-400 to-emerald-600 flex items-center justify-center mb-2">
+          <i class="fa-solid fa-gift text-white text-lg"></i>
+        </div>
+        <p class="text-xs text-white/60 mb-1">Wishlist</p>
+        <p class="font-semibold text-white text-sm">Beli Tinggal Kedip Mata ✨</p>
+      </div>
+
+      <div class="glass rounded-2xl p-4 card-hover">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 to-blue-500 flex items-center justify-center mb-2">
+          <i class="fa-solid fa-ruler-vertical text-white text-lg"></i>
+        </div>
+        <p class="text-xs text-white/60 mb-1">Tinggi Badan</p>
+        <p class="font-semibold text-white text-sm">190 cm </p>
+      </div>
+
+      <div class="glass rounded-2xl p-4 card-hover">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-400 to-pink-600 flex items-center justify-center mb-2">
+          <i class="fa-solid fa-location-dot text-white text-lg"></i>
+        </div>
+        <p class="text-xs text-white/60 mb-1">Alamat</p>
+        <p class="font-semibold text-white text-sm">Jepang, Osaka 🇯</p>
+      </div>
+
+      <div class="glass rounded-2xl p-4 card-hover col-span-2">
+        <div class="flex items-center gap-2 mb-2">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-pink-300 to-rose-400 flex items-center justify-center">
+            <i class="fa-solid fa-tv text-white text-lg"></i>
+          </div>
+          <p class="text-xs text-white/60">Anime Favorit</p>
+        </div>
+        <p class="font-semibold text-white text-sm">Chibi Maruko Chan </p>
+      </div>
+
+      <div class="glass rounded-2xl p-4 card-hover col-span-2">
+        <div class="flex items-center gap-2 mb-2">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-violet-400 to-purple-600 flex items-center justify-center">
+            <i class="fa-solid fa-quote-left text-white text-lg"></i>
+          </div>
+          <p class="text-xs text-white/60">Moto Hidup</p>
+        </div>
+        <p class="font-semibold text-white text-sm italic">"Gagal boleh, bangkrut jangan" 💪</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- JUJU LOV SECTION -->
+  <section class="mb-6">
+    <div class="glass-dark rounded-3xl p-5 sm:p-6 card-hover border-2 border-hot-pink/30">
+      <div class="flex items-center justify-center gap-2 mb-4">
+        <i class="fa-solid fa-heart text-3xl text-hot-pink animate-pulse"></i>
+        <span class="text-lg font-bold gradient-text">My Boypren</span>
+        <i class="fa-solid fa-heart text-3xl text-hot-pink animate-pulse"></i>
+      </div>
+      
+      <div class="text-center">
+        <div class="w-24 h-24 mx-auto rounded-full p-1 shimmer-border mb-3">
+          <img
+            src="p7.png"
+            alt="Juju"
+            class="w-full h-full rounded-full object-cover border-4 border-bg-dark"
+            loading="lazy"
+          />
+        </div>
+        <p class="font-display text-2xl font-bold text-white mb-1">Juju Luv 💕</p>
+        <p class="text-soft-pink text-sm">The love of my life ✨</p>
+        <div class="flex justify-center gap-2 mt-4">
+          <span class="glass px-3 py-1 rounded-full text-xs text-pastel-pink">
+            <i class="fa-solid fa-ring text-hot-pink mr-1"></i> Taken
+          </span>
+          <span class="glass px-3 py-1 rounded-full text-xs text-pastel-pink">
+            <i class="fa-solid fa-infinity text-hot-pink mr-1"></i> Forever
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL LINKS - HANYA TIKTOK -->
+  <section class="mb-8">
+    <p class="text-xs text-white/60 uppercase tracking-wider mb-3 font-semibold text-center">
+      <i class="fa-solid fa-link text-hot-pink mr-1"></i> Connect with me
+    </p>
+
+    <div class="space-y-3">
+      <!-- TIKTOK LINK - LANGSUNG KE AKUN -->
+      <a href="https://www.tiktok.com/@pannelz_" target="_blank" class="link-btn glass rounded-2xl p-4 flex items-center gap-4 min-h-[60px]">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-pink-400 via-red-400 to-cyan-400 flex items-center justify-center flex-shrink-0">
+          <i class="fa-brands fa-tiktok text-white text-xl"></i>
+        </div>
+        <div class="flex-1 min-w-0">
+          <p class="font-semibold text-white truncate">TikTok</p>
+          <p class="text-xs text-white/60 truncate">@pannelz_ · Follow me!</p>
+        </div>
+        <i class="fa-solid fa-arrow-right text-hot-pink"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-6 border-t border-white/5">
+    <p class="text-xs text-white/40 mb-2">
+      made with <i class="fa-solid fa-heart text-hot-pink"></i> by Vanya Imut Kece Abiez ✦ 2025
+    </p>
+    <div class="flex items-center justify-center gap-1 text-[10px] text-white/30">
+      <span class="w-1 h-1 bg-hot-pink rounded-full animate-pulse"></span>
+      <span>soft spoken girlie </span>
+    </div>
+  </footer>
+
+</main>
+
+<!-- FLOATING HEARTS BACKGROUND -->
+<div class="fixed bottom-0 left-0 w-full h-full pointer-events-none z-0 overflow-hidden">
+  <i class="fa-solid fa-heart floating-heart text-hot-pink text-sm" style="left: 10%; animation-delay: 0s;"></i>
+  <i class="fa-solid fa-heart floating-heart text-pastel-pink text-xs" style="left: 30%; animation-delay: 1s;"></i>
+  <i class="fa-solid fa-heart floating-heart text-deep-pink text-sm" style="left: 60%; animation-delay: 2s;"></i>
+  <i class="fa-solid fa-heart floating-heart text-hot-pink text-xs" style="left: 85%; animation-delay: 1.5s;"></i>
+</div>
+
+<!-- LIGHTBOX (FULLSCREEN IMAGE VIEWER) -->
+<div id="lightbox" class="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+  <button class="lightbox-nav lightbox-prev" onclick="changeImage(-1)">
+    <i class="fa-solid fa-chevron-left"></i>
+  </button>
+  <button class="lightbox-nav lightbox-next" onclick="changeImage(1)">
+    <i class="fa-solid fa-chevron-right"></i>
+  </button>
+  <div class="lightbox-content" id="lightboxContent">
+    <img id="lightboxImg" src="" alt="Fullscreen" />
+  </div>
+  <div class="lightbox-counter" id="lightboxCounter">1 / 1</div>
+</div>
+
+<!-- SCRIPTS -->
+<script>
+  const galleryData = {
+    roblox: [
+      'rblx1.png',
+      'rblx2.png',
+      'rblx3.png',
+      'pp.png'
+    ],
+    kucing: [
+      'cat.png'
+    ],
+    random: [
+      'p1.png',
+      'p7.png',
+      'p3.png',x`
+      'p4.png',
+      'pp.png'
+    ]
+  };
+
+  let currentCategory = '';
+  let currentIndex = 0;
+  let touchStartX = 0;
+  let touchEndX = 0;
+
+  function openLightbox(index, category) {
+    currentCategory = category;
+    currentIndex = index;
+    updateLightbox();
+    
+    const lightbox = document.getElementById('lightbox');
+    lightbox.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    const lightbox = document.getElementById('lightbox');
+    lightbox.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  function updateLightbox() {
+    const img = document.getElementById('lightboxImg');
+    const counter = document.getElementById('lightboxCounter');
+    const images = galleryData[currentCategory];
+    
+    img.src = images[currentIndex];
+    counter.textContent = `${currentIndex + 1} / ${images.length}`;
+  }
+
+  function changeImage(direction) {
+    const images = galleryData[currentCategory];
+    currentIndex += direction;
+    
+    if (currentIndex < 0) {
+      currentIndex = images.length - 1;
+    } else if (currentIndex >= images.length) {
+      currentIndex = 0;
+    }
+    
+    updateLightbox();
+  }
+
+  const lightboxContent = document.getElementById('lightboxContent');
+
+  lightboxContent.addEventListener('touchstart', (e) => {
+    touchStartX = e.changedTouches[0].screenX;
+  }, {passive: true});
+
+  lightboxContent.addEventListener('touchend', (e) => {
+    touchEndX = e.changedTouches[0].screenX;
+    handleSwipe();
+  }, {passive: true});
+
+  function handleSwipe() {
+    const swipeThreshold = 50;
+    const diff = touchStartX - touchEndX;
+    
+    if (Math.abs(diff) > swipeThreshold) {
+      if (diff > 0) {
+        changeImage(1);
+      } else {
+        changeImage(-1);
+      }
+    }
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (document.getElementById('lightbox').classList.contains('active')) {
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') changeImage(-1);
+      if (e.key === 'ArrowRight') changeImage(1);
+    }
+  });
+
+  function createHeart(x, y) {
+    const heart = document.createElement('i');
+    heart.className = 'fa-solid fa-heart touch-heart';
+    const size = Math.random() * 15 + 10;
+    heart.style.fontSize = size + 'px';
+    const colors = ['#FF69B4', '#FFC0CB', '#FF1493', '#FFB6C1'];
+    heart.style.color = colors[Math.floor(Math.random() * colors.length)];
+    heart.style.left = x + 'px';
+    heart.style.top = y + 'px';
+    heart.style.transform = `rotate(${Math.random() * 360}deg)`;
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 1500);
+  }
+
+  document.addEventListener('touchmove', function(e) {
+    if (Math.random() > 0.7) {
+      const touch = e.touches[0];
+      createHeart(touch.clientX, touch.clientY);
+    }
+  }, { passive: true });
+
+  function handleSwipe() {
+    const swipeThreshold = 50;
+    const diff = touchStartX - touchEndX;
+    
+    if (Math.abs(diff) > swipeThreshold) {
+      if (diff > 0) {
+        changeImage(1);
+      } else {
+        changeImage(-1);
+      }
+    }
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (document.getElementById('lightbox').classList.contains('active')) {
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') changeImage(-1);
+      if (e.key === 'ArrowRight') changeImage(1);
+    }
+  });
+
+  function createHeart(x, y) {
+    const heart = document.createElement('i');
+    heart.className = 'fa-solid fa-heart touch-heart';
+    const size = Math.random() * 15 + 10;
+    heart.style.fontSize = size + 'px';
+    const colors = ['#FF69B4', '#FFC0CB', '#FF1493', '#FFB6C1'];
+    heart.style.color = colors[Math.floor(Math.random() * colors.length)];
+    heart.style.left = x + 'px';
+    heart.style.top = y + 'px';
+    heart.style.transform = `rotate(${Math.random() * 360}deg)`;
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 1500);
+  }
+
+  document.addEventListener('touchmove', function(e) {
+    if (Math.random() > 0.7) {
+      const touch = e.touches[0];
+      createHeart(touch.clientX, touch.clientY);
+    }
+  }, { passive: true });
+
+  let lastHeartTime = 0;
+  document.addEventListener('mousemove', function(e) {
+    const now = Date.now();
+    if (now - lastHeartTime > 150 && Math.random() > 0.85) {
+      createHeart(e.clientX, e.clientY);
+      lastHeartTime = now;
+    }
+  });
+
+  document.addEventListener('click', function(e) {
+    const heartCount = Math.floor(Math.random() * 3) + 3;
+    for (let i = 0; i < heartCount; i++) {
+      setTimeout(() => {
+        const offsetX = (Math.random() - 0.5) * 60;
+        const offsetY = (Math.random() - 0.5) * 60;
+        createHeart(e.clientX + offsetX, e.clientY + offsetY);
+      }, i * 100);
+    }
+  });
+
+  document.getElementById('lightbox').addEventListener('click', function(e) {
+    if (e.target === this || e.target.id === 'lightboxContent') {
+      closeLightbox();
+    }
+  });
+</script>
+
+</body>
+</html>
